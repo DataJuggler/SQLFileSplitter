@@ -1,12 +1,16 @@
 ﻿
 SQL File Splitter is a simple WInForms app that splits large SQL Files into chunks. The default chunk size is 50,000 lines, although you can change it.
 
+This is a .NET 10 project. You can use Visual Studio 2022 or Visual Studio 2026 to run this project. 
+Make sure you have Desktop Development (WinForms, WPF) enabled in your Visual Studio setup.
+If you use Visual Studio 2022, you must have Visual Studio 2026 installed, or more specifically, .NET 10 installed.
+
 # Note
-The first version is for one table only. 
+The first version is designed for one table only per file.
 
 Background: Recently the person that sits in my chair deleted my local copy of my work database. When I export the files from our production server
 the files are so large SQL Server cannot execute them. I have 128 gigs of memory and I would run out of memory. 
-SQL File Splitter splits them into manageable sizes.
+SQL File Splitter splits files into manageable sizes.
 
 # Usage
 
